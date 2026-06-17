@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html Lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+     <meta name="description" content="codeBloom Accessibility exercise"/>
+     <link rel="stylesheet" href="ls.css"/>
+<link rel="stylesheet"href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+     <title>My portfolio</title>
+     </head>
+<body>
+                <!--   header     -->
+ <header class="header">
+     <a href="#"><img src="logo.png"alt="logo" class="logo"></a>
+     <div class="navMenu" id="navMenu">     
+    <i class="bx bx-x" onclick="closeMenu()"></i>
+         <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><a href="About.html">About</a></li>
+         <li><a href="services.html">Services</a></li>
+         <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+         </ul>
+     </div>
+     
+      <i class="bx bx-menu" onclick="openMenu()"></i>
+      
+      
+ </header>
+ 
+              <!--sub heading session   -->
+ <section class="sub-header" id="sub-header">
+    <h1><span>Recent</span> Projects</h1>
+ </section>
+                <!-- portfolio-sectiom-->
+<section class="portfolio" id="portfolio">
+    <div class="text-title">
+      <h2>Custom Apparel<span> Projects</span></h2>
+    </div>  
+    <div class="portfolio-content">
+        <div class="row">
+            <img src="second.jpg" alt="high" class="up">
+            <div class="cover">
+           <h4>Contemporary High-Fashion Ensemble</h4>
+            <p>A bold statement in modern women's fashion, this outfit pairs a sleek, sleeveless black turtleneck bodysuit with high-waisted, wide-leg trousers. The dramatic abstract wave pattern on the pants adds a dynamic, artistic flair, perfect for the modern woman who loves sophisticated styling.</p>
+                <a href=""><i class="bx bx-link-external"></i></a>
+            </div>
+         </div>
+           <div class="row">
+         <img src="first.jpg" alt="floral" class="up">
+            <div class="cover">
+                <h4>Sophisticated Floral Maxi Dress</h4>
+                <p>This elegant maxi dress features an intricate, vintage-inspired blue and gold floral motif, beautifully broken up by a clean, asymmetrical white panel that runs down the side. The tailored fit, long sleeves, and crisp white cuffs bring a modern, high-end twist to a classic pattern.</p>
+                <a href=""><i class="bx bx-link-external"></i></a>
+            </div>
+        </div>
+      </section>
+      
+      <section class="portfolio" id="portfolio">
+    <div class="text-title">
+      <h2>Abaya and Hijab<span> Projects</span></h2>
+    </div>  
+    <div class="portfolio-content">
+        <div class="row">
+            <img src="wow.jpg" alt="habayah" class="up">
+            <div class="cover">
+                <h4>Luxury Embellished Abaya</h4>
+                <p>Designed for special occasions, this breathtaking chocolate-brown abaya features dramatic, wide bell sleeves and intricate rhinestone detailing. The shimmering vertical accents drape beautifully down the sleeves and bodice, creating a regal and sophisticated look that stands out in any crowd.</p>
+                <a href=""><i class="bx bx-link-external"></i></a>
+            </div>
+        </div>
+        <div class="row">
+            <img src="fifth.jpg" alt="hijab" class="up">
+            <div class="cover">
+           <h4>Elegant Layered Hijab & Abaya Set</h4>
+          <p>This project showcases a beautiful, flowing modest wear ensemble designed for daily elegance. Featuring a striking, multi-layered lavender khimar paired with a classic black abaya, the outfit offers full coverage while maintaining a lightweight, graceful silhouette for outdoor wear.</p>
+                <a href=""><i class="bx bx-link-external"></i></a>
+            </div>
+        </div> 
+        </section>
+        
+   <section class="portfolio" id="portfolio">
+    <div class="text-title">
+      <h2>School Uniforms and Sportwears <span> Projects</span></h2>
+    </div>
+    <div class="portfolio-content">
+        <div class="row">
+            <img src="third.jpg" alt="uniform" class="up">
+            <div class="cover">
+                <h4>Tailored School Uniform Sets</h4>
+                <p>A project focused on precision and durability, these classic school uniform designs offer a smart, polished look for students. The male mannequin features a crisp white shirt, tie, navy sweater vest, and trousers, while the female mannequin showcases a matching tailored vest and a traditional pleated plaid skirt.</p>
+                <a href=""><i class="bx bx-link-external"></i></a>
+            </div>
+        </div> 
+        <div class="row">
+            <img src="forth.jpg" alt="suit" class="up">
+            <div class="cover">
+                <h4>Premium Custom Tracksuit</h4>
+                <p>Blending athletic functionality with street style, this custom-designed tracksuit features a sharp color-blocked aesthetic in grey, black, and white. Tailored from high-performance, breathable fabric, the set includes a zippered jacket and matching tapered joggers for the ultimate casual comfort.</p>
+                <a href=""><i class="bx bx-link-external"></i></a>
+            </div>
+        </div> <div class="row">
+            <img src="seven.jpg" alt="knitwear" class="up">
+            <div class="cover">
+                <h4>Classic Knitwear</h4>
+                <p>A timeless addition to any wardrobe, this custom-tailored men’s V-neck cardigan blends comfort with sophisticated style. Knit from premium, lightweight yarn making it the perfect layering piece for both casual and semi-formal occasions.</p>
+                <a href=""><i class="bx bx-link-external"></i></a>
+            </div>
+        </div> </div> 
+</section> 
+                  <!-- footer -->
+ <footer class="footer">
+     <div class="attribution">
+  <p>Design with <i class='bx bxs-heart'></i>by Deep0x
+        </p>
+     </div>
+     <div class="move-up">
+      <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i>
+</a>
+     </div>
+ </footer>
+     <script>
+     var navMenu=document.getElementById('navMenu');
+     
+     function openMenu() {
+         navMenu.style.right='0';
+     }
+     function closeMenu() {
+         navMenu.style.right='-200px';
+    }
+</script>
+   </body>
+     </html>

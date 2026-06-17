@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html Lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+     <meta name="description" content="codeBloom Accessibility exercise"/>
+     <link rel="stylesheet" href="ls.css"/>
+<link rel="stylesheet"href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+     <title>My portfolio</title>
+     </head>
+<body>
+                <!--   header     -->
+ <header class="header">
+     <a href="#"><img src="logo.png"alt="logo" class="logo"></a>
+     <div class="navMenu" id="navMenu">     
+    <i class="bx bx-x" onclick="closeMenu()"></i>
+         <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><a href="About.html">About</a></li>
+         <li><a href="services.html">Services</a></li>
+         <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+         </ul>
+     </div>
+     
+      <i class="bx bx-menu" onclick="openMenu()"></i>
+      
+      
+ </header>
+ 
+              <!--sub heading session   -->
+ <section class="sub-header" id="sub-header">
+    <h1>About <span>Us</span></h1> 
+ </section>
+                  <!-- about -->
+   <section class="about" id="about">
+       <div class="about-img">
+           <img src="about.jpg" alt="about" class="about-img">
+       </div>
+       <div class="about-text"> 
+       <h4><span>we're</span> Fashion &Apparel Specialist</h4>
+       <p>we are dedicated to clothing you in elegance and beauty.we provide top quality garments for all walks of life, including premium modest wear, custom school uniforms, athletic gear,and traditional native attire.
+     <br> <br> we believe that what you wear is a reflection of who you are. That’s why we pour care and expert craftsmanship into everything we create. Whether you are looking for modest elegance with our custom abayas and hijabs, gearing up with premium tracksuits and sports gear, or dressing the next generation in durable school uniforms, we've got you covered. Experience the perfect blend of comfort, durability, and style with us.</p>
+       <a href="https://wa.me/2348071747623?text=Hi%20I%20am%20here%20from%20your%20portfolio" target="_blank" class="btn">let's talk</a>
+       </div>
+   </section>
+   <section class="others" id="others">
+       <div class="sub-text-title">
+         <h2><span>Founder</span></h2>
+       </div>
+       <div class="other-image">
+        <img src="aa.jpg" alt="founder">
+       <span class="circle-spin"></span>
+       </div>
+     <div class="other-text">
+        <h1>Umm Idris</h1>
+      <p>She is a Muslimah, a wife, a mother, and a skilled fashion specialist. Driven by a desire to bring elegance and beauty to the clothing industry<br><br>she established Ridwãnullah Ventures to serve schools, sports lovers, and families alike. True to her values of growth and community impact <br><br>she also offers hands-on training to aspiring designers, sharing her expertise to lift others up. Her dedication makes Ridwãnullah Ventures more than just an apparel brand—it is a center for creativity and learning.</p>
+     </div>
+     <div>
+         <a href="https://wa.me/2348071747623?text=Hi%20I%20am%20here%20from%20your%20portfolio" target="_blank" class="btn">Patronise Us</a>
+     </div>
+   </section>
+         
+                  <!-- footer -->
+ <footer class="footer">
+     <div class="attribution">
+  <p>Design with <i class='bx bxs-heart'></i>by Deep0x
+        </p>
+     </div>
+     <div class="move-up">
+      <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i>
+</a>
+     </div>
+ </footer>
+     <script>
+     var navMenu=document.getElementById('navMenu');
+     
+     function openMenu() {
+         navMenu.style.right='0';
+     }
+     function closeMenu() {
+         navMenu.style.right='-200px';
+    }
+</script>
+   </body>
+     </html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html Lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+     <meta name="description" content="codeBloom Accessibility exercise"/>
+     <link rel="stylesheet" href="ls.css"/>
+<link rel="stylesheet"href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+     <title>My portfolio</title>
+     </head>
+<body>
+                <!--   header     -->
+ <header class="header">
+     <a href="#"><img src="logo.png"alt="logo" class="logo"></a>
+     <div class="navMenu" id="navMenu">     
+    <i class="bx bx-x" onclick="closeMenu()"></i>
+         <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><a href="About.html">About</a></li>
+         <li><a href="services.html">Services</a></li>
+         <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+         </ul>
+     </div>
+     
+      <i class="bx bx-menu" onclick="openMenu()"></i>
+      
+      
+ </header>
+ 
+              <!--sub heading session   -->
+ <section class="sub-header" id="sub-header">
+    <h1>Our<span> Services</span></h1> 
+ </section>
+                <!-- services -->
+   <section class="services" id="services">
+       <div class="text-title">
+           <h2>What We<span> Do?</span></h2>
+       </div>
+       <div class="services-content">
+          <div class="box">
+           <div class="icon">
+             <i class='bx bx-closet'></i>
+           </div>
+           <h3>Custom Apparel</h3>
+           <p>Celebrate tradition and personal style with our bespoke custom tailoring services. From intricate, elegant traditional native attire to uniquely customized garments, we work closely with you to bring your fashion vision to life, ensuring a flawless fit and exceptional craftsmanship that makes you stand out.
+
+</p>
+  <a href="#" class="btn">Patronise Us</a>
+          </div>
+          <div class="box">
+           <div class="icon">
+             <i class='bx bxs-spa'></i>
+           </div>
+           <h3>Abaya &Hijab</h3>
+           <p>Discover the perfect blend of grace, modesty, and modern fashion with our signature Islamic wear. Crafted from luxurious, lightweight, and opaque fabrics, our custom abayas and hijabs feature elegant drapes and beautiful finishes, making them ideal for both dignified daily wear and special, memorable occasions.
+
+</p>
+
+       <a href="#" class="btn">Patronise Us</a>
+          </div>
+          <div class="box">
+           <div class="icon">
+             <i class='bx bx-run'></i>
+           </div>
+           <h3>Tracksuit,Vest & Cardigan</h3>
+         <p>​Stay comfortable, warm, and stylish with our versatile layering pieces. Whether you need sleek tracksuits for fitness routines, tailored vests for a sharp look, or cozy cardigans for everyday warmth, we deliver well-fitted, premium knitwear and outerwear that effortlessly blend functionality with a clean, modern aesthetic.
+</p>
+
+       <a href="#" class="btn">Patronise Us</a>
+          </div>
+          <div class="box">
+           <div class="icon">
+             <i class='bx bxs-shopping-bag'></i>
+           </div>
+           <h3>Socks,Gloves,sleeves& Niqoob</h3>
+           <p>​Complete your look with our premium collection of everyday essentials and modest accessories. From soft, breathable socks and gloves to comfortable arm sleeves and beautifully tailored niqoobs, every piece is crafted from high-quality fabrics designed to offer maximum coverage, comfort, and durability throughout the day.</p>
+       <a href="#" class="btn">Patronise Us</a>
+          </div>
+          <div class="box">
+           <div class="icon">
+             <i class='bx bxs-award'></i>
+           </div>
+           <h3>School Uniform &Sport Wear</h3>
+        <p>​We design and manufacture premium, durable school uniforms and athletic apparel built to withstand the energy of daily school life. Our uniforms combine smart tailoring with comfort, while our sportswear utilizes breathable, flexible fabrics that allow students to perform at their best during sports and physical activities.
+</p>
+       <a href="#" class="btn">Patronise Us</a>
+          </div>
+       </div>
+   </section>
+   <section class="others" id="others">
+       <div class="sub-text-title">
+         <h2>Other<span> Service</span></h2>
+       </div>
+       <div class="other-image">
+        <img src="oke.jpg" alt="founder">
+       <span class="circle-spin"></span>
+       </div>
+     <div class="other-text">
+        <h1>Apprentice<span> Training</span></h1>
+      <p>We believe in empowering the next generation of fashion creatives and entrepreneurs. Our comprehensive apprentice training program offers hands-on, professional mentorship for passionate individuals eager to master the art of tailoring and fashion design. Under the direct guidance of our founder, students are taken through a structured curriculum that covers everything from foundational garment construction and pattern drafting to advanced styling, fabric selection, and machine operation.<br>
+We don't just teach people how to sew; we equip our apprentices with the technical precision, attention to detail, and business insights needed to launch successful fashion brands of their own. Whether you are a complete beginner looking to learn a lifelong skill or an aspiring designer wanting to refine your craft, our training environment is designed to foster creativity, confidence, and professional excellence.</p>
+     </div>
+     <div>
+         <a href="https://wa.me/2348071747623?text=Hi%20I%20want%20to%20enrol"target="_blank" class="btn">Enrol Now</a>
+     </div>
+   </section>
+           
+                  <!-- footer -->
+ <footer class="footer">
+     <div class="attribution">
+  <p>Design with <i class='bx bxs-heart'></i>by Deep0x
+        </p>
+     </div>
+     <div class="move-up">
+      <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i>
+</a>
+     </div>
+ </footer>
+     <script>
+     var navMenu=document.getElementById('navMenu');
+     
+     function openMenu() {
+         navMenu.style.right='0';
+     }
+     function closeMenu() {
+         navMenu.style.right='-200px';
+    }
+</script>
+   </body>
+     </html>

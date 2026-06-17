@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html Lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+     <meta name="description" content="codeBloom Accessibility exercise"/>
+     <link rel="stylesheet" href="ls.css"/>
+<link rel="stylesheet"href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+     <title>My portfolio</title>
+     </head>
+<body>
+                <!--   header     -->
+ <header class="header">
+     <a href="#"><img src="logo.png"alt="logo" class="logo"></a>
+     <div class="navMenu" id="navMenu">     
+    <i class="bx bx-x" onclick="closeMenu()"></i>
+         <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><a href="About.html">About</a></li>
+         <li><a href="services.html">Services</a></li>
+         <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+         </ul>
+     </div>
+     
+      <i class="bx bx-menu" onclick="openMenu()"></i>
+      
+      
+ </header>
+ 
+              <!--sub heading session   -->
+ <section class="sub-header" id="sub-header">
+    <h1>Contact <span>Us</span></h1> 
+ </section>
+   <!-- contact section -->
+    <section class="map">
+        <iframe 
+          width="80%" 
+          height="300" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.1423455320573!2d3.9213123745300894!3d7.337920114002636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1039ce1e6c21fc81%3A0xaa692412953a1f6d!2sAmuloko%20Road%2C%20Ibadan%20201103%2C%20Oyo!5e0!3m2!1sen!2sng!4v1717789456281!5m2!1sen!2sng">
+        </iframe>
+    </section>
+    <section class="contact" id="contact">
+        <div class="contact-text">
+            <h3 class="dot">Let’s Create Together</h3>
+            <p>Have a custom design in mind or want to learn more about my work? we will bring your fashion ideas to life with high-quality tailoring and perfect fits. Get in touch today to discuss your next piece!
+</p>
+            <div class="list">
+           <li><a href="tel">+2348071747623</a></li>
+           <li><a href="mailto">adeoyemodinat20@gmail.com</a></li>
+        <li><a href="#">Like ,Share & Subscribe</a></li> </div>
+           <div class="icons">
+     <a href="#"><i class='bx bxl-facebook'></i></a>
+     <a href="#"><i class='bx bxl-instagram'></i></a>
+     <a href="#"><i class='bx bxl-twitter'></i></a>
+     <a href="#"><i class='bx bxl-youtube'></i></a>
+       </div>
+     </div>
+      <div class="contact-form">
+         <form action="#">
+ <input type="text"placeholder="Your Name" required>
+ <input type="email"placeholder="Your Email" required>
+ <input type="Tel" placeholder="Your Mobile Number" required>
+  <textarea id="comment" name="comment" placeholder="How can I help you?" cols="30"rows="10" required></textarea>
+    <input type="submit" value="Send Message" class="submit">
+         </form>
+      </div>
+    </section>
+         
+                  <!-- footer -->
+ <footer class="footer">
+     <div class="attribution">
+  <p>Design with <i class='bx bxs-heart'></i>by Deep0x
+        </p>
+     </div>
+     <div class="move-up">
+      <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i>
+</a>
+     </div>
+ </footer>
+     <script>
+     var navMenu=document.getElementById('navMenu');
+     
+     function openMenu() {
+         navMenu.style.right='0';
+     }
+     function closeMenu() {
+         navMenu.style.right='-200px';
+    }
+</script>
+   </body>
+     </html>
